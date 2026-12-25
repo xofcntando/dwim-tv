@@ -4,7 +4,7 @@
   "description": "DWIM TV \u2014 a TV-style streaming app deployable on Render free tier with external video storage",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node scripts/start.js",
     "test": "node --test test/"
   },
   "engines": {
