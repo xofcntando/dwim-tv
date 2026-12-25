@@ -4,6 +4,6 @@ services:
     runtime: node
     plan: free
     buildCommand: npm install
-    startCommand: node server.js
+    startCommand: node scripts/start.js
     healthCheckPath: /healthz
     autoDeploy: true
